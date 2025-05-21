@@ -129,7 +129,8 @@ Offset | Type/Length | Name | Notes
 The next _<shape/polygon count>_ records will describe the shapes.
 * Bytes 0-1, 2-3, 4-5: x, y, z normals (note: these point away from the visible side)
 * Bytes 6-7: offset, _from byte 0 of this record_, to find the variable-length record describing which vertices to use for this shape
-The next _<shape/polygon count>_ records are variable-length records connecting the vertices of the object. For each shape:
+
+The next **Shape Count** records are variable-length records connecting the vertices of the object. For each shape:
 First byte: 1st bit: indicates if 1-sided (0) or 2-sided (1); 2nd bit: indicates if it should be flat shaded (0) or Gouraud shaded (1); remaining bits: number of vertices (e.g., if `0x86` then we have a two-sided polygon of 6 vertices like a TIE Fighter panel)
 
 If a line (2 vertices):
