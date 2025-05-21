@@ -144,7 +144,8 @@ If a polygon:
 * 2 bytes (repeats the values for the first vertex)
 
 Each vertex index references the vertices found earlier.
-If first unknown byte for the LOD record is not 0x81, the next 3 * <shape count> bytes will contain unknown data. (More research needed here.)
+
+If the first unknown byte for the LOD record is not `0x81`, the next 3 * **Shape Count** bytes will contain unknown data. (More research needed here.)
 
 #### Marks
 
